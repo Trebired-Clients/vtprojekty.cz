@@ -13,7 +13,9 @@ type BuiltSite = Awaited<ReturnType<typeof buildSite>>["config"];
 
 const { config: startup } = await loadStartupConfig(process.cwd());
 const port = resolvePrimaryPort(startup) ?? 0;
+
 if (!port) throw new Error("the startup config declares no port for the dev server");
+
 const origin = `http://localhost:${port}`;
 const identity = readProductIdentity();
 let built: BuiltSite | null = null;
@@ -56,6 +58,6 @@ await runStartup({
       ],
     },
     logger,
-    messageData: { origins: [origin], ports: [port], product: { name: identity.displayName, version: identity.version } },
+    templateData: { origins: [origin], ports: [port], product: { name: identity.displayName, version: identity.version } },
     terminate: (exitCode: number) => process.exit(exitCode),
 });

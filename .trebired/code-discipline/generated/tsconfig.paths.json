@@ -118,9 +118,6 @@
       "#cq3iwgvcx9kn": [
         "../../../src/frontend/shared/paths.ts"
       ],
-      "#d0ydn4o0duzw": [
-        "../../../src/frontend/shared/route_path.ts"
-      ],
       "#d6z2se7xlizj": [
         "../../frontend/palette.ts"
       ],
@@ -141,9 +138,6 @@
       ],
       "#erqloku2tvbz": [
         "../../../src/frontend/components/chrome/utils.ts"
-      ],
-      "#f3lfkiy4d4cg": [
-        "../../../src/frontend/shared/chrome_roots.tsx"
       ],
       "#f81x7aq2ru7e": [
         "../../../src/frontend/components/venue/i18n/en.ts"

@@ -4,6 +4,10 @@ All notable changes to `vtprojekty-cz` will be documented here.
 
 This project follows semantic versioning once published.
 
+## 1.1.0
+
+- Moved to `@trebired/frontend` 32.1.1. Every page is rendered on the server and nothing is hydrated; the header, its group sheets, the language switch, the lightbox and the map and menu embeds are bound by the runtime from the server markup.
+
 ## 1.0.7
 
 - Moved to `@trebired/frontend` 29.8.0.
